@@ -344,6 +344,9 @@ footer{padding:34px 0 120px;text-align:center;color:var(--muted);font-size:14.5p
   .mbar .btn{flex:1}
 }
 @media(prefers-reduced-motion:reduce){.arch{animation:none}.strands path{animation:none;stroke-dashoffset:0}*{scroll-behavior:auto!important;transition:none!important}}
+.hero-portrait{position:relative;justify-self:center;align-self:center;margin:0 0 84px;width:min(100%, 260px)}
+.hero-portrait img{display:block;width:100%;height:auto;border-radius:140px 140px 20px 20px;border:1px solid var(--honey)}
+@media(max-width:760px){.hero-portrait{width:min(100%, 200px);margin:0 0 52px}}
 </style>
 </head>
 <body>
@@ -382,11 +385,9 @@ footer{padding:34px 0 120px;text-align:center;color:var(--muted);font-size:14.5p
         <a class="btn btn-ghost" href="https://brandisharp.glossgenius.com/" rel="noopener">Book an Appointment</a>
       </div>
     </div>
-    <div class="arches" role="img" aria-label="Three tall arches in honey, ash, and rose-gold blonde tones">
-      <div class="arch a1"><span>Honey</span></div>
-      <div class="arch a2"><span>Ash</span></div>
-      <div class="arch a3"><span>Rose gold</span></div>
-    </div>
+    <figure class="hero-portrait">
+      <img src="/images/brandi-sharp.webp" alt="Brandi Sharp, hairstylist in Gretna, Nebraska" width="160" height="282">
+    </figure>
   </div>
 </section>
 
