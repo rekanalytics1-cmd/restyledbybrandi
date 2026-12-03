@@ -22,4 +22,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://__DOMAIN__/sitemap.xml
+Sitemap: https://restyledbybrandi.com/sitemap.xml
