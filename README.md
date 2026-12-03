@@ -1,20 +1,19 @@
 # Restyled by Brandi website
 
-Restyled by Brandi website, first version
+A one-page site for Restyled by Brandi, a hair salon in Gretna, Nebraska. Booking goes to https://brandisharp.glossgenius.com/
 
-Files: index.html, robots.txt, sitemap.xml, check_placeholders.sh, GOOGLE_BUSINESS_PROFILE_CHECKLIST.md
+## Files
+- index.html: the whole site (services, prices, hours text, FAQ, and the hidden Google business data)
+- robots.txt, sitemap.xml: for search engines
+- check_placeholders.sh: run before launch to find anything left unfilled
+- GOOGLE_BUSINESS_PROFILE_CHECKLIST.md: steps for her Google profile
 
-Fill these in (search for the double-underscore names) before publishing:
-  __DOMAIN__         the final domain, e.g. restyledbybrandihair.com (no https://)
-  __PHONE_E164__     phone for the Call now buttons, e.g. +14025551234
-  __PHONE_DISPLAY__  phone as shown, e.g. (402) 555-1234
-  __STREET__ __ZIP__ salon street address and ZIP (if she works from home, remove the address lines instead)
+## Before launch
+Fill in these placeholders in index.html, robots.txt and sitemap.xml:
+- __DOMAIN__ (the final domain, no https://)
+- __PHONE_E164__ (for Call now buttons, e.g. +14025551234) and __PHONE_DISPLAY__ (e.g. (402) 555-1234)
+- __STREET__ and __ZIP__ (or remove the address lines if she works from home)
+Then remove the TEMPORARY-NOINDEX line in index.html and run ./check_placeholders.sh.
 
-Run ./check_placeholders.sh to confirm nothing is left.
-Booking link used everywhere: https://brandisharp.glossgenius.com/
-
-Services and prices live in services.json (source: her GlossGenius services page, Nov 26, 2026).
-To change them: edit services.json, then run: python3 build.py   (rebuilds the services section and the Google markup).
-
-
-BEFORE LAUNCH: remove the TEMPORARY-NOINDEX meta line in index.html (it keeps Google from indexing the unfinished site).
+## Changing services or prices
+Edit index.html directly. A service appears in two places: the visible price list (search for the service name) and the hidden JSON-LD business data near the top (the "makesOffer" list). Change both so they match.
