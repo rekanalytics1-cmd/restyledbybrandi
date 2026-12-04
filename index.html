@@ -218,7 +218,7 @@ a{color:inherit}
 header{position:sticky;top:0;z-index:20;background:#000}
 .bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
 .brand{font-family:'Instrument Serif',serif;font-size:30px;text-decoration:none;color:#fff;letter-spacing:-.01em;white-space:nowrap}
-nav.links{display:flex;gap:30px;font-size:15.5px;font-weight:500}
+nav.links{display:flex;gap:16px;font-size:15.5px;font-weight:500}
 nav.links a{text-decoration:none;color:rgba(255,255,255,.8)}
 nav.links a:hover{color:var(--honey)}
 .cta-row{display:flex;gap:10px;flex-wrap:wrap}
@@ -303,6 +303,7 @@ footer{padding:34px 0 120px;text-align:center;color:var(--muted);font-size:14.5p
   .menus{grid-template-columns:1fr;gap:44px}
   .studio .wrap{grid-template-columns:1fr;gap:40px}
 }
+@media(max-width:1100px){nav.links{display:none}}
 @media(max-width:760px){
   nav.links{display:none}
   .bar .cta-row .btn-ghost{display:none}
@@ -332,6 +333,7 @@ footer{padding:34px 0 120px;text-align:center;color:var(--muted);font-size:14.5p
       <a href="#faq">FAQ</a>
       <a href="/reviews/">Reviews</a>
       <a href="/salon-demarco/">Location</a>
+      <a href="/blog/">Blog</a>
     </nav>
     <div class="cta-row">
       <a class="btn btn-ghost btn-sm" href="tel:+18334469022">Call to Book</a>
@@ -443,7 +445,7 @@ footer{padding:34px 0 120px;text-align:center;color:var(--muted);font-size:14.5p
 </main>
 
 <footer>
-  <div class="wrap">&copy; <span id="y">2026</span> Restyled Hair Suite &middot; Hair salon in Gretna, Nebraska</div>
+  <div class="wrap">&copy; <span id="y">2026</span> Restyled Hair Suite &middot; Hair salon in Gretna, Nebraska &middot; <a href="/blog/">Blog</a></div>
 </footer>
 
 <div class="mbar" aria-label="Quick actions">
